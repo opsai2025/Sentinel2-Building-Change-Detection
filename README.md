@@ -1,4 +1,4 @@
-﻿# Sentinel-2 Building Change Detection
+# Sentinel-2 Building Change Detection
 
 A Persian-language Streamlit application for exploring building changes over time using Sentinel-2 imagery and Google Earth Engine. Draw a study area, process monthly imagery, and compare building predictions across dates.
 
@@ -63,4 +63,4 @@ The first tab selects the analysis dates and region and starts monthly processin
 
 ## Checks and limitations
 
-Run `python -m unittest test_authentication` for authentication unit checks. `test_refactor.py` compares the refactor to the original source in a sibling directory and is not a standalone test. Full processing requires working Earth Engine access, the matching checkpoint and suitable imagery. The interface requires a network connection for map baselayers. The code uses cloud probability 50, gap-fill masked percentage 20 and maximum zero percentage 1.0; refer to `constants.py` for the executable settings.
+Run `python -m unittest test_authentication` for authentication unit checks. Full processing requires working Earth Engine access, the matching checkpoint and suitable imagery. The interface requires a network connection for map baselayers. The code uses cloud probability 50, gap-fill masked percentage 20 and maximum zero percentage 1.0; refer to `constants.py` for the executable settings.

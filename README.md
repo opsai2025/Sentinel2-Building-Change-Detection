@@ -10,6 +10,22 @@ A Persian-language Streamlit application for exploring building changes over tim
 
 The model is `segmentation_models_pytorch.UnetPlusPlus` with a `timm-efficientnet-b8` encoder, 12 input channels, one output class, and SCSE decoder attention. Inference runs on CPU. The input bands are B1, B2, B3, B4, B5, B6, B7, B8, B8A, B9, B11 and B12; patches are 224 × 224 pixels. Predictions depend on image availability and cloud cover and should be independently checked before use in decisions.
 
+## Example: Tehran, August–November 2024
+
+These screenshots show a real-data preview for an approximately 2.24 × 2.24 km area in central Tehran. Four Sentinel-2 scenes were processed with this repository's trained model and classification code, then displayed with the application's Streamlit components. The preview was assembled with preloaded scenes and predictions; it does **not** show a complete run of the normal Earth Engine download and monthly-compositing workflow. See [example details and data sources](docs/example-tehran.md).
+
+**Study area** — the selected region on the interactive map.
+
+![Study area selected on the Tehran map](docs/tehran-area.png)
+
+**Monthly predictions** — natural-color imagery alongside the model's building masks.
+
+![Four months of Sentinel-2 imagery and building classifications](docs/tehran-classification.png)
+
+**Change analysis** — the application's comparison and potential-change maps. The highlighted pixels are model predictions, not independently verified construction.
+
+![Change-analysis metrics and comparison maps](docs/tehran-change.png)
+
 ## Requirements
 
 - 64-bit Python 3.11 on Windows or Linux and enough memory and disk space for the model and imagery.

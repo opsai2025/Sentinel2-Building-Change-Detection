@@ -1,0 +1,7 @@
+﻿.env
+.venv/
+.uv-cache/
+.python/
+earth_engine_key_base64.txt
+*.pt
+__pycache__/
